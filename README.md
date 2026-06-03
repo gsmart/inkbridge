@@ -1,5 +1,7 @@
 # InkBridge
 
+![InkBridge demo](assets/inkbridge-demo.png)
+
 Handwriting input, captured cleanly and bridged into digital text.
 
 InkBridge is a standalone handwriting capture and recognition POC with a React frontend, FastAPI backend, and provider-based recognition architecture.
