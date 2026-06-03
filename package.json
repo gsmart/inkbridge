@@ -1,0 +1,10 @@
+{
+  "name": "inkbridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "InkBridge is a standalone handwriting capture and recognition POC with a React frontend, FastAPI backend, and provider-based recognition architecture.",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "setup:paddleocr": "node scripts/setup.mjs --with-paddleocr"
+  }
+}

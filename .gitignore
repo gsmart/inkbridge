@@ -1,0 +1,21 @@
+# Frontend
+frontend/.next/
+frontend/node_modules/
+frontend/out/
+
+# Backend
+backend/.venv/
+backend/.paddlex-cache/
+backend/**/__pycache__/
+backend/**/*.py[cod]
+
+# Environment
+.env
+frontend/.env
+backend/.env
+
+# Local planning notes
+docs/HANDWRITING_INPUT_PLAN.md
+
+# System
+.DS_Store

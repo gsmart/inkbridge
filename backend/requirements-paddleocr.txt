@@ -1,0 +1,7 @@
+# Optional local OCR provider.
+# Install only when you want RECOGNITION_PROVIDER=paddleocr.
+#
+# PaddleOCR 3.x requires a PaddlePaddle inference engine. The official docs
+# install CPU PaddlePaddle from the Paddle package index.
+
+paddleocr==3.3.2
